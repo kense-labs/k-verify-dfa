@@ -12,5 +12,10 @@ fn main() {
     let dead = verify_dfa::step_state(3, 2, tr[..], 4, 2, 1);
     assert(!dead.ok && dead.rc == 2);
     assert(verify_dfa::dfa_diagnostic(dead.rc) == "undefined_transition");
+    assert(verify_dfa::dfa_diagnostic(99) == "unknown_error");
+    let e1a = verify_dfa::step_state(0, 2, tr[..], 4, 0, 0);
+    assert(!e1a.ok && e1a.rc == 1);
+    let e1b = verify_dfa::step_state(3, 2, tr[..], 4, -1, 0);
+    assert(!e1b.ok && e1b.rc == 1);
     print("E2E OK");
 }
