@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_dfa_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace verify_dfa;
 
 import std;
-import .internal.core;
+import .internal.verify_dfa_core;
 
 struct DfaStep {
     ok:         bool = false,
@@ -29,6 +29,6 @@ fn step_state(num_states: i64, alphabet: i64, trans: const i64[:], accept_mask: 
     if nxt < 0 || nxt >= num_states {
         return DfaStep { ok: false, rc: 2, next_state: -1, accepted: false };
     }
-    let accepted = core::is_accept(accept_mask, nxt);
+    let accepted = verify_dfa_core::is_accept(accept_mask, nxt);
     return DfaStep { ok: true, rc: 0, next_state: nxt, accepted: accepted };
 }
