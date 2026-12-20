@@ -1,0 +1,8 @@
+{
+  "scope": "确定性有限自动机（DFA）执行引擎，校验状态/字母表边界与死状态迁移，跟踪接收态掩码。",
+  "domain": "3 状态 × 2 字符字母表与非法状态/符号共 32 组步进转移验证。",
+  "mutant": [
+    "    let accepted = core::is_accept(accept_mask, nxt);",
+    "    let accepted = core::is_accept(accept_mask, state);"
+  ]
+}

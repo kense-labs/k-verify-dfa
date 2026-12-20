@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn is_accept(mask: i64, st: i64) -> bool {
+    return ((mask >> st) & 1) != 0;
+}
