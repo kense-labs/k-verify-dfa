@@ -1,6 +1,6 @@
 # k-verify-dfa
 
-K0868 · 有限自动机执行 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0868 · 有限自动机执行 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 确定性有限自动机（DFA）执行引擎，校验状态/字母表边界与死状态迁移，跟踪接收态掩码。
 
@@ -11,7 +11,7 @@ K0868 · 有限自动机执行 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_dfa;`：
 
 ```sh
-k add kense-labs/k-verify-dfa --version "^0.1.0"
+k add kense-labs/k-verify-dfa --version "^0.1.1"
 k lock
 k audit
 ```
