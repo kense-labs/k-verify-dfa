@@ -10,7 +10,7 @@ struct DfaStep {
     accepted:   bool = false,
 }
 
-fn dfa_diagnostic(rc: i64) -> const u8[:] {
+inline fn dfa_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "state_or_symbol_out_of_bounds"; }
     if rc == 2 { return "undefined_transition"; }
@@ -18,7 +18,7 @@ fn dfa_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // trans has size num_states * alphabet
-fn step_state(num_states: i64, alphabet: i64, trans: const i64[:], accept_mask: i64, state: i64, sym: i64) -> DfaStep {
+inline fn step_state(num_states: i64, alphabet: i64, trans: const i64[:], accept_mask: i64, state: i64, sym: i64) -> DfaStep {
     if num_states <= 0 || alphabet <= 0 || trans.len < num_states * alphabet {
         return DfaStep { ok: false, rc: 1, .. };
     }
